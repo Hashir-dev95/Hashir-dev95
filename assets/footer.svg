@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#070B16"/><stop offset="0.5" stop-color="#0D1730"/><stop offset="1" stop-color="#08262B"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ECF8E"/><stop offset="1" stop-color="#4F8CFF"/></linearGradient>
+    <clipPath id="r"><rect width="1280" height="150" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="150" fill="url(#g)"/>
+    <path fill="#3ECF8E" fill-opacity="0.12" d="M0 100 C 200 60 400 140 640 100 S 1080 60 1280 100 V150 H0Z">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 100 C 200 60 400 140 640 100 S 1080 60 1280 100 V150 H0Z;M0 90 C 200 130 400 60 640 100 S 1080 130 1280 90 V150 H0Z;M0 100 C 200 60 400 140 640 100 S 1080 60 1280 100 V150 H0Z"/>
+    </path>
+    <path fill="#4F8CFF" fill-opacity="0.12" d="M0 115 C 240 85 420 145 700 115 S 1060 90 1280 120 V150 H0Z">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 115 C 240 85 420 145 700 115 S 1060 90 1280 120 V150 H0Z;M0 120 C 240 145 420 90 700 120 S 1060 145 1280 110 V150 H0Z;M0 115 C 240 85 420 145 700 115 S 1060 90 1280 120 V150 H0Z"/>
+    </path>
+    <text x="640" y="56" fill="#fff" font-size="26" font-weight="700" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Building ideas into polished mobile experiences</text>
+    <text x="640" y="84" fill="#9FB0CC" font-size="15" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">one app at a time</text>
+    <rect y="146" width="1280" height="4" fill="url(#a)"/>
+  </g>
+</svg>
