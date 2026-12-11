@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="Hashir Khan - Mobile App Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070B16"/><stop offset="0.55" stop-color="#0D1730"/><stop offset="1" stop-color="#08262B"/>
+      <stop offset="0" stop-color="#0B0907"/><stop offset="0.55" stop-color="#1A120D"/><stop offset="1" stop-color="#2B160B"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3ECF8E"/><stop offset="1" stop-color="#4F8CFF"/>
+      <stop offset="0" stop-color="#FF7A2F"/><stop offset="1" stop-color="#FFC857"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
-      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#7FE6B8"/><stop offset="1" stop-color="#8DB4FF"/>
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#FFB27D"/><stop offset="1" stop-color="#FFE08A"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="-0.6 0" to="0.6 0" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
-    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18264A"/><stop offset="1" stop-color="#0B1430"/></linearGradient>
-    <radialGradient id="b1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#4F8CFF" stop-opacity="0.45"/><stop offset="1" stop-color="#4F8CFF" stop-opacity="0"/></radialGradient>
-    <radialGradient id="b2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3ECF8E" stop-opacity="0.35"/><stop offset="1" stop-color="#3ECF8E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1D14"/><stop offset="1" stop-color="#150F0B"/></linearGradient>
+    <radialGradient id="b1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFC857" stop-opacity="0.45"/><stop offset="1" stop-color="#FFC857" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF7A2F" stop-opacity="0.35"/><stop offset="1" stop-color="#FF7A2F" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity="0.04"/></pattern>
     <clipPath id="round"><rect width="1280" height="380" rx="24"/></clipPath>
     <style>
@@ -54,28 +54,28 @@
     <!-- TEXT -->
     <g class="sans">
       <g class="r1">
-        <rect x="70" y="58" width="240" height="32" rx="16" fill="#3ECF8E" fill-opacity="0.12" stroke="#3ECF8E" stroke-opacity="0.55"/>
-        <circle class="dot" cx="92" cy="74" r="5" fill="#3ECF8E"/>
-        <text x="108" y="79" fill="#7FE6B8" font-size="13.5" font-weight="700" letter-spacing="1">MOBILE APP DEVELOPER</text>
+        <rect x="70" y="58" width="240" height="32" rx="16" fill="#FF7A2F" fill-opacity="0.12" stroke="#FF7A2F" stroke-opacity="0.55"/>
+        <circle class="dot" cx="92" cy="74" r="5" fill="#FF7A2F"/>
+        <text x="108" y="79" fill="#FFB27D" font-size="13.5" font-weight="700" letter-spacing="1">MOBILE APP DEVELOPER</text>
       </g>
       <text class="r2" x="68" y="170" fill="url(#shine)" font-size="76" font-weight="800" letter-spacing="-2">Hashir Khan</text>
-      <text class="r3" x="70" y="214" fill="#B4C3DD" font-size="24" font-weight="500">I build fast, polished apps with React Native.</text>
-      <text class="r3 mono" x="70" y="246" fill="#7F90AE" font-size="17">Secure backends  ·  Clean UI  ·  Real-world workflows</text>
+      <text class="r3" x="70" y="214" fill="#E8DACA" font-size="24" font-weight="500">I build fast, polished apps with React Native.</text>
+      <text class="r3 mono" x="70" y="246" fill="#9C9082" font-size="17">Secure backends  ·  Clean UI  ·  Real-world workflows</text>
       <g class="r4">
-        <rect x="70" y="272" width="132" height="36" rx="18" fill="#61DAFB" fill-opacity="0.1" stroke="#61DAFB" stroke-opacity="0.5"/>
-        <text x="136" y="296" fill="#8BE6FF" font-size="14" font-weight="600" text-anchor="middle">React Native</text>
-        <rect x="212" y="272" width="116" height="36" rx="18" fill="#3178C6" fill-opacity="0.18" stroke="#5B9BEA" stroke-opacity="0.6"/>
-        <text x="270" y="296" fill="#9CC2F5" font-size="14" font-weight="600" text-anchor="middle">TypeScript</text>
-        <rect x="338" y="272" width="112" height="36" rx="18" fill="#3ECF8E" fill-opacity="0.12" stroke="#3ECF8E" stroke-opacity="0.55"/>
-        <text x="394" y="296" fill="#7FE6B8" font-size="14" font-weight="600" text-anchor="middle">Supabase</text>
-        <rect x="460" y="272" width="118" height="36" rx="18" fill="#6E8FD6" fill-opacity="0.14" stroke="#8AA8E6" stroke-opacity="0.55"/>
-        <text x="519" y="296" fill="#B3C8F2" font-size="14" font-weight="600" text-anchor="middle">PostgreSQL</text>
+        <rect x="70" y="272" width="132" height="36" rx="18" fill="#FFF3E6" fill-opacity="0.07" stroke="#FFD9B0" stroke-opacity="0.35"/>
+        <text x="136" y="296" fill="#FFE9CF" font-size="14" font-weight="600" text-anchor="middle">React Native</text>
+        <rect x="212" y="272" width="116" height="36" rx="18" fill="#FFF3E6" fill-opacity="0.07" stroke="#FFD9B0" stroke-opacity="0.35"/>
+        <text x="270" y="296" fill="#FFE9CF" font-size="14" font-weight="600" text-anchor="middle">TypeScript</text>
+        <rect x="338" y="272" width="112" height="36" rx="18" fill="#FFF3E6" fill-opacity="0.07" stroke="#FFD9B0" stroke-opacity="0.35"/>
+        <text x="394" y="296" fill="#FFE9CF" font-size="14" font-weight="600" text-anchor="middle">Supabase</text>
+        <rect x="460" y="272" width="118" height="36" rx="18" fill="#FFF3E6" fill-opacity="0.07" stroke="#FFD9B0" stroke-opacity="0.35"/>
+        <text x="519" y="296" fill="#FFE9CF" font-size="14" font-weight="600" text-anchor="middle">PostgreSQL</text>
       </g>
     </g>
 
     <!-- FLOATING LOGOS -->
     <g class="fa"><g transform="translate(690,96)">
-      <rect x="-34" y="-34" width="68" height="68" rx="18" fill="#0B1430" stroke="#61DAFB" stroke-opacity="0.45"/>
+      <rect x="-34" y="-34" width="68" height="68" rx="18" fill="#150F0B" stroke="#fff" stroke-opacity="0.18"/>
       <g stroke="#61DAFB" stroke-width="2.4" fill="none">
         <ellipse rx="22" ry="8.5"/><ellipse rx="22" ry="8.5" transform="rotate(60)"/><ellipse rx="22" ry="8.5" transform="rotate(120)"/>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
@@ -87,7 +87,7 @@
       <text y="9" text-anchor="middle" fill="#fff" font-size="26" font-weight="800" class="sans">TS</text>
     </g></g>
     <g class="fc"><g transform="translate(690,300)">
-      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#0B1F1A" stroke="#3ECF8E" stroke-opacity="0.5"/>
+      <rect x="-28" y="-28" width="56" height="56" rx="16" fill="#150F0B" stroke="#fff" stroke-opacity="0.18"/>
       <path d="M4 -16 L-12 4 H-1 L-4 16 L12 -4 H1 Z" fill="#3ECF8E"/>
     </g></g>
 
@@ -109,15 +109,15 @@
         <rect width="180" height="320" rx="30" fill="url(#phone)" stroke="#fff" stroke-opacity="0.3" stroke-width="2.2"/>
         <rect x="67" y="11" width="46" height="9" rx="4.5" fill="#05080F"/>
         <rect x="16" y="38" width="148" height="72" rx="14" fill="url(#accent)"/>
-        <text x="30" y="62" fill="#06121A" font-size="11" font-weight="700" class="sans">Welcome back</text>
-        <text x="30" y="90" fill="#06121A" font-size="22" font-weight="800" class="sans">GoldKing</text>
+        <text x="30" y="62" fill="#1A0F08" font-size="11" font-weight="700" class="sans">Welcome back</text>
+        <text x="30" y="90" fill="#1A0F08" font-size="22" font-weight="800" class="sans">GoldKing</text>
         <g>
-          <rect class="bar" x="24" y="130" width="14" height="60" rx="4" fill="#4F8CFF" style="animation-delay:0s"/>
-          <rect class="bar" x="46" y="130" width="14" height="60" rx="4" fill="#3ECF8E" style="animation-delay:.3s"/>
-          <rect class="bar" x="68" y="130" width="14" height="60" rx="4" fill="#4F8CFF" style="animation-delay:.6s"/>
-          <rect class="bar" x="90" y="130" width="14" height="60" rx="4" fill="#3ECF8E" style="animation-delay:.9s"/>
-          <rect class="bar" x="112" y="130" width="14" height="60" rx="4" fill="#4F8CFF" style="animation-delay:1.2s"/>
-          <rect class="bar" x="134" y="130" width="14" height="60" rx="4" fill="#3ECF8E" style="animation-delay:1.5s"/>
+          <rect class="bar" x="24" y="130" width="14" height="60" rx="4" fill="#FFC857" style="animation-delay:0s"/>
+          <rect class="bar" x="46" y="130" width="14" height="60" rx="4" fill="#FF7A2F" style="animation-delay:.3s"/>
+          <rect class="bar" x="68" y="130" width="14" height="60" rx="4" fill="#FFC857" style="animation-delay:.6s"/>
+          <rect class="bar" x="90" y="130" width="14" height="60" rx="4" fill="#FF7A2F" style="animation-delay:.9s"/>
+          <rect class="bar" x="112" y="130" width="14" height="60" rx="4" fill="#FFC857" style="animation-delay:1.2s"/>
+          <rect class="bar" x="134" y="130" width="14" height="60" rx="4" fill="#FF7A2F" style="animation-delay:1.5s"/>
         </g>
         <rect x="16" y="206" width="148" height="18" rx="9" fill="#fff" fill-opacity="0.08"/>
         <rect x="16" y="232" width="110" height="18" rx="9" fill="#fff" fill-opacity="0.08"/>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="58" viewBox="0 0 196 58" role="img" aria-label="LinkedIn">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5EDE3"/><stop offset="1" stop-color="#E6D6C2"/></linearGradient>
+ <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <clipPath id="c"><rect x="2" y="2" width="192" height="54" rx="27"/></clipPath>
+ <filter id="sd" x="-20%" y="-40%" width="140%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.4"/></filter>
+</defs>
+<g filter="url(#sd)"><rect x="2" y="2" width="192" height="54" rx="27" fill="url(#g)"/></g>
+<g clip-path="url(#c)"><rect x="-80" y="0" width="60" height="58" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" from="-80" to="256" dur="3.6s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(34,29)"><rect x="-13" y="-13" width="26" height="26" rx="6" fill="#0A66C2"/><text x="0" y="6.5" text-anchor="middle" fill="#fff" font-size="17" font-weight="900" font-family="Arial,sans-serif">in</text></g>
+<text x="62" y="35" fill="#1A0F08" font-size="17" font-weight="800" font-family="Segoe UI,Helvetica,Arial,sans-serif">LinkedIn</text>
+</svg>

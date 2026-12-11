@@ -3,14 +3,16 @@
 <img src="./assets/banner.svg" alt="Hashir Khan - Mobile App Developer" width="100%" />
 
 <a href="https://github.com/Hashir-dev95">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=3ECF8E&center=true&vCenter=true&width=760&lines=Building+fast+%26+polished+mobile+apps;React+Native+%7C+TypeScript+%7C+Supabase;Clean+UI.+Secure+backends.+Real+products." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=FF7A2F&center=true&vCenter=true&width=760&lines=Building+fast+%26+polished+mobile+apps;React+Native+%7C+TypeScript+%7C+Supabase;Clean+UI.+Secure+backends.+Real+products." alt="Typing animation" />
 </a>
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashirkhanrn)
-[![WhatsApp Business](https://img.shields.io/badge/WhatsApp-Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/SSEDNLSB55E5G1)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F8CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://hashir-dev95.vercel.app)
+<a href="https://www.linkedin.com/in/hashirkhanrn"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+<a href="https://wa.me/message/SSEDNLSB55E5G1"><img src="./assets/btn-whatsapp.svg" height="48" alt="WhatsApp Business" /></a>&nbsp;
+<a href="https://hashir-dev95.vercel.app"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
+
+<br/><br/>
 
 <img src="./assets/divider.svg" width="70%" alt="" />
 
@@ -42,45 +44,12 @@ I'm a **mobile app developer** who builds with **React Native + TypeScript**, ba
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 👑 GoldKing
-Mobile app with registration, login, profile management, role-based access, and smooth drawer/stack navigation.
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏫 School Management System
-Role-based institute app: admissions, interviews, attendance, progress tracking, fees, and notifications.
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-</td>
+<td width="50%"><img src="./assets/card-goldking.svg" alt="GoldKing" /></td>
+<td width="50%"><img src="./assets/card-school.svg" alt="School Management System" /></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📊 WhatsApp Sales Automation
-Turns daily WhatsApp sales messages into structured Excel records, with duplicate prevention.
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Portfolio Website
-My personal site with projects and skills.
-
-[![Visit](https://img.shields.io/badge/Visit-hashir--dev95.vercel.app-4F8CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://hashir-dev95.vercel.app)
-
-</td>
+<td width="50%"><img src="./assets/card-whatsapp.svg" alt="WhatsApp Sales Automation" /></td>
+<td width="50%"><a href="https://hashir-dev95.vercel.app"><img src="./assets/card-portfolio.svg" alt="Portfolio Website" /></a></td>
 </tr>
 </table>
 
@@ -90,8 +59,8 @@ My personal site with projects and skills.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hashir-dev95&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1730" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashir-dev95&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1730" alt="Top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hashir-dev95&show_icons=true&hide_border=true&title_color=FF7A2F&text_color=D8CCBE&icon_color=FFC857&bg_color=1A120D" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashir-dev95&layout=compact&hide_border=true&title_color=FF7A2F&text_color=D8CCBE&bg_color=1A120D" alt="Top languages" />
 
 </div>
 
@@ -99,10 +68,11 @@ My personal site with projects and skills.
 
 ## 🎯 Currently Learning
 
-![Advanced React Native](https://img.shields.io/badge/Advanced-React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript Architecture](https://img.shields.io/badge/TypeScript-Architecture-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Supabase RLS](https://img.shields.io/badge/Supabase-RLS_%26_Auth-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git Workflows](https://img.shields.io/badge/Pro-Git_Workflows-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
+
+<img src="./assets/learning.svg" width="100%" alt="Currently learning: Advanced React Native, TypeScript architecture, Supabase RLS and auth, Git workflows" />
+
+</div>
 
 ## 🤝 Let's Connect
 
@@ -110,8 +80,9 @@ I'm always up for learning, building, and collaborating on good ideas.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hashirkhanrn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hashirkhanrn)
-[![WhatsApp Business](https://img.shields.io/badge/Chat_on-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/message/SSEDNLSB55E5G1)
+<a href="https://www.linkedin.com/in/hashirkhanrn"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>&nbsp;
+<a href="https://wa.me/message/SSEDNLSB55E5G1"><img src="./assets/btn-whatsapp.svg" height="48" alt="WhatsApp Business" /></a>&nbsp;
+<a href="https://hashir-dev95.vercel.app"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio" /></a>
 
 <br/>
 
