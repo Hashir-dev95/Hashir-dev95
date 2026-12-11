@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Hashir Khan - Mobile App Developer" width="100%" />
 
 <a href="https://github.com/Hashir-dev95">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=FF7A2F&center=true&vCenter=true&width=760&lines=Building+fast+%26+polished+mobile+apps;React+Native+%7C+TypeScript+%7C+Supabase;Clean+UI.+Secure+backends.+Real+products." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=F78166&center=true&vCenter=true&width=760&lines=Building+fast+%26+polished+mobile+apps;React+Native+%7C+TypeScript+%7C+Supabase;Clean+UI.+Secure+backends.+Real+products." alt="Typing animation" />
 </a>
 
 <br/><br/>
@@ -59,8 +59,7 @@ I'm a **mobile app developer** who builds with **React Native + TypeScript**, ba
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Hashir-dev95&show_icons=true&hide_border=true&title_color=FF7A2F&text_color=D8CCBE&icon_color=FFC857&bg_color=1A120D" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hashir-dev95&layout=compact&hide_border=true&title_color=FF7A2F&text_color=D8CCBE&bg_color=1A120D" alt="Top languages" />
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: stars, commits, pull requests, streak and top languages" />
 
 </div>
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="208" height="58" viewBox="0 0 208 58" role="img" aria-label="WhatsApp">
 <defs>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5EDE3"/><stop offset="1" stop-color="#E6D6C2"/></linearGradient>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6EDF3"/><stop offset="1" stop-color="#C9D1D9"/></linearGradient>
  <linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <clipPath id="c"><rect x="2" y="2" width="204" height="54" rx="27"/></clipPath>
  <filter id="sd" x="-20%" y="-40%" width="140%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.4"/></filter>
@@ -8,5 +8,5 @@
 <g filter="url(#sd)"><rect x="2" y="2" width="204" height="54" rx="27" fill="url(#g)"/></g>
 <g clip-path="url(#c)"><rect x="-80" y="0" width="60" height="58" fill="url(#s)" transform="skewX(-20)"><animate attributeName="x" from="-80" to="268" dur="3.6s" repeatCount="indefinite"/></rect></g>
 <g transform="translate(34,29)"><g fill="none" stroke="#1FA855" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 12 L-9.5 4 A12.5 12.5 0 1 1 -2 10.5 Z"/><path d="M-5 -4 C-5 3 2 8 8 5" stroke-width="2.3"/></g></g>
-<text x="62" y="35" fill="#1A0F08" font-size="17" font-weight="800" font-family="Segoe UI,Helvetica,Arial,sans-serif">WhatsApp</text>
+<text x="62" y="35" fill="#0d1117" font-size="17" font-weight="800" font-family="Segoe UI,Helvetica,Arial,sans-serif">WhatsApp</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Terminal">
   <defs>
-    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF7A2F"/><stop offset="1" stop-color="#FFC857"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F78166"/><stop offset="1" stop-color="#D2A8FF"/></linearGradient>
     <clipPath id="c1"><rect class="m m1" x="30" y="60" width="940" height="30"/></clipPath>
     <clipPath id="c2"><rect class="m m2" x="30" y="100" width="940" height="30"/></clipPath>
     <clipPath id="c3"><rect class="m m3" x="30" y="140" width="940" height="30"/></clipPath>
@@ -15,15 +15,15 @@
       @keyframes loop{0%,92%{opacity:1}100%{opacity:1}}
     </style>
   </defs>
-  <rect x="1" y="1" width="998" height="248" rx="16" fill="#100C0A" stroke="#fff" stroke-opacity="0.14"/>
+  <rect x="1" y="1" width="998" height="248" rx="16" fill="#0d1117" stroke="#fff" stroke-opacity="0.14"/>
   <path d="M1 17a16 16 0 0 1 16-16h966a16 16 0 0 1 16 16v26H1z" fill="#fff" fill-opacity="0.05"/>
   <circle cx="28" cy="22" r="6" fill="#FF5F57"/><circle cx="50" cy="22" r="6" fill="#FEBC2E"/><circle cx="72" cy="22" r="6" fill="#28C840"/>
-  <text x="500" y="27" fill="#8C8074" text-anchor="middle" class="mono" style="font-size:13px">hashir@mobile-dev: ~</text>
+  <text x="500" y="27" fill="#6e7681" text-anchor="middle" class="mono" style="font-size:13px">hashir@mobile-dev: ~</text>
   <g class="mono">
-    <g clip-path="url(#c1)"><text x="30" y="82"><tspan fill="#FF7A2F">$</tspan><tspan fill="#F5EDE3"> whoami</tspan></text></g>
-    <g clip-path="url(#c2)"><text x="30" y="122"><tspan fill="#8C8074">→</tspan><tspan fill="#FFD9B0"> Hashir Khan, mobile app developer from Swat, Pakistan</tspan></text></g>
-    <g clip-path="url(#c3)"><text x="30" y="162"><tspan fill="#FF7A2F">$</tspan><tspan fill="#F5EDE3"> stack --current</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="30" y="202"><tspan fill="#8C8074">→</tspan><tspan fill="#FFC857"> react-native</tspan><tspan fill="#8C8074"> · </tspan><tspan fill="#FFB27D">typescript</tspan><tspan fill="#8C8074"> · </tspan><tspan fill="#FF7A2F">supabase</tspan><tspan fill="#8C8074"> · </tspan><tspan fill="#FFE08A">postgres</tspan></text></g>
-    <text class="cur" x="30" y="232" fill="#FF7A2F">▌</text>
+    <g clip-path="url(#c1)"><text x="30" y="82"><tspan fill="#F78166">$</tspan><tspan fill="#E6EDF3"> whoami</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="30" y="122"><tspan fill="#6e7681">→</tspan><tspan fill="#C9D1D9"> Hashir Khan, mobile app developer from Swat, Pakistan</tspan></text></g>
+    <g clip-path="url(#c3)"><text x="30" y="162"><tspan fill="#F78166">$</tspan><tspan fill="#E6EDF3"> stack --current</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="30" y="202"><tspan fill="#6e7681">→</tspan><tspan fill="#D2A8FF"> react-native</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#FFA198">typescript</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#F78166">supabase</tspan><tspan fill="#6e7681"> · </tspan><tspan fill="#E2C5FF">postgres</tspan></text></g>
+    <text class="cur" x="30" y="232" fill="#F78166">▌</text>
   </g>
 </svg>
